@@ -1,0 +1,6 @@
+streamlit>=1.68,<2
+yfinance>=1.8,<2
+pandas>=2.2,<4
+numpy>=2.0,<3
+plotly>=6.0,<8
+openai>=3.66,<4
